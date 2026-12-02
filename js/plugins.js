@@ -11,5 +11,6 @@ var $plugins =
 {"name":"Complex3Quiz","status":true,"description":"Complex3 连接器 v7.0 —— GameBoy 配色，只冻结玩家移动，放行鼠标","parameters":{}},
 {"name":"KJ_Cursor","status":true,"description":"Cursor V1.02 修复冲突","parameters":{"Method":"1","Name":"Cursor","PicSizeX":"32","PicSizeY":"32","Click":"true"}},
 {"name":"ASJigsawGame","status":false,"description":"【V1.0.2】拼图小游戏","parameters":{}},
-{"name":"JigsawGame","status":false,"description":"【V1.1.0】拼图小游戏 - 支持整图切割与坐标设置","parameters":{}}
+{"name":"JigsawGame","status":false,"description":"【V1.1.0】拼图小游戏 - 支持整图切割与坐标设置","parameters":{}},
+{"name":"PolyQuiz","status":true,"description":"PolyQuiz v1.0 —— Embed Polynomial Long Division Lab, GameBoy-style","parameters":{}}
 ];
