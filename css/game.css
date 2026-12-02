@@ -95,6 +95,22 @@ body {
     border-top: 12px solid rgba(255, 255, 255, 1);
     animation: fadein 2s ease, spin 1.5s linear infinite;
 }
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Hides scrollbars */
+    background-color: black;
+}
+
+#GameCanvas {
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain; /* Keeps aspect ratio without stretching */
+}
 @keyframes fadein {
     0% {
         opacity: 0;
@@ -115,19 +131,3 @@ body {
     }
 }
 /* Make the game fill the entire screen */
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden; /* Hides scrollbars */
-    background-color: black;
-}
-
-#GameCanvas {
-    width: 100vw !important;
-    height: 100vh !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: contain; /* Keeps aspect ratio without stretching */
-}
