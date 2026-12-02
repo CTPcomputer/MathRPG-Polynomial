@@ -3,7 +3,14 @@ body {
     -webkit-user-select: none;
     -ms-user-select: none;
     user-select: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Hides scrollbars */
+    background-color: black;
 }
+
 #errorPrinter {
     position: absolute;
     left: 50%;
@@ -17,6 +24,7 @@ body {
     color: #fff;
     z-index: 9;
 }
+
 #errorName {
     color: #ff0;
     font-weight: bold;
@@ -25,6 +33,7 @@ body {
     -ms-user-select: text;
     user-select: text;
 }
+
 #errorMessage {
     color: #fff;
     -moz-user-select: text;
@@ -32,6 +41,7 @@ body {
     -ms-user-select: text;
     user-select: text;
 }
+
 #retryButton {
     font-size: 20px;
     color: #fff;
@@ -40,6 +50,7 @@ body {
     margin: 20px;
     padding: 10px;
 }
+
 #fpsCounterBox {
     position: absolute;
     left: 5px;
@@ -50,6 +61,7 @@ body {
     opacity: 0.8;
     z-index: 8;
 }
+
 #fpsCounterLabel {
     position: absolute;
     top: 0px;
@@ -62,6 +74,7 @@ body {
     color: #fff;
     text-align: left;
 }
+
 #fpsCounterNumber {
     position: absolute;
     top: 0px;
@@ -74,6 +87,7 @@ body {
     color: #fff;
     text-align: right;
 }
+
 #loadingSpinner {
     margin: auto;
     position: absolute;
@@ -85,6 +99,7 @@ body {
     height: 120px;
     z-index: 10;
 }
+
 #loadingSpinnerImage {
     margin: 0px;
     padding: 0px;
@@ -95,22 +110,24 @@ body {
     border-top: 12px solid rgba(255, 255, 255, 1);
     animation: fadein 2s ease, spin 1.5s linear infinite;
 }
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden; /* Hides scrollbars */
+
+/* ==========================================
+   FULLSCREEN FIX
+   ========================================== */
+
+/* Forces the game container and canvas to stretch to the window edges */
+#gameContainer, #GameCanvas {
+    width: 100vw !important;
+    height: 100vh !important;
+    max-width: 100vw !important;
+    max-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    object-fit: contain; /* Prevents the game from looking stretched */
     background-color: black;
 }
 
-#GameCanvas {
-    width: 100vw !important;
-    height: 100vh !important;
-    max-width: none !important;
-    max-height: none !important;
-    object-fit: contain; /* Keeps aspect ratio without stretching */
-}
 @keyframes fadein {
     0% {
         opacity: 0;
@@ -122,6 +139,7 @@ html, body {
         opacity: 1;
     }
 }
+
 @keyframes spin {
     0% {
         transform: rotate(0deg);
@@ -130,4 +148,3 @@ html, body {
         transform: rotate(360deg);
     }
 }
-/* Make the game fill the entire screen */
